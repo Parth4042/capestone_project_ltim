@@ -1,0 +1,13 @@
+supplier_id,supplier_name,city,contract_start_date,contract_end_date
+SUP01,ABC Logistics,Mumbai,2023-01-01,2023-12-31
+SUP01,ABC Logistics Pvt Ltd,Mumbai,2024-01-01,9999-12-31
+SUP02,FastTrack,Bombay,2023-06-01,2024-01-31
+SUP02,Fast Track Logistics,Mumbai,2024-02-01,9999-12-31
+SUP03,SpeedX,Pune,2023-03-01,9999-12-31
+SUP03,SpeedX Express,Pune,2024-01-15,9999-12-31
+SUP04,RapidGo,Delhi,2023-07-01,9999-12-31
+SUP05,NorthStar,Kolkata,2023-05-01,9999-12-31
+SUP06,BlueDart Express,Mumbai,2023-04-01,9999-12-31
+SUP07,SpeedWays,Chennai,2023-08-01,2023-12-31
+SUP08,,Hyderabad,2023-09-01,9999-12-31
+SUP09,QuickMove,,2023-10-01,9999-12-31

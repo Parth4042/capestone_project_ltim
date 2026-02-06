@@ -1,0 +1,13 @@
+origin_city,destination_city,standard_distance_km
+Mumbai,Pune,150
+Bombay,Pune,150
+Mumbai,Delhi,1400
+Delhi,Mumbai,1450
+Pune,Pune,0
+Bangalore,Chennai,350
+Chennai,Bangalore,350
+Mumbai,Jaipur,1200
+Delhi,Jaipur,280
+Mumbai,Udaipur,780
+Pune,Indore,600
+Pune,Hyderabad,550

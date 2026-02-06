@@ -1,0 +1,6 @@
+warehouse_id,product_id,available_qty,last_updated
+WH01,PRD01,100,2024-01-10
+WH01,PRD01,100,2024-01-10
+WH02,PRD02,-5,2024-01-11
+WH03,PRD03,0,2024-01-14
+WH04,PRD04,50,
