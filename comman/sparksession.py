@@ -1,6 +1,8 @@
 from pyspark.sql import SparkSession
+import os
+def create_spark(app_name):
+   
 
-def create_spark(app_name="DC"):
     spark = (
         SparkSession.builder
         .appName(app_name)
