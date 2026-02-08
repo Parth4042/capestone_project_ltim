@@ -1,4 +1,0 @@
-Questions:
-1) if column have mixed type of data what datatype we should we use for DF for cleaning?
-
-2) Did we handle name validation like we should accept only 
