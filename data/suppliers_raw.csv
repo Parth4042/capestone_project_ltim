@@ -1,0 +1,52 @@
+supplier_id,supplier_name,contact_email,phone,rating,region,last_updated
+SUP001,Supplier 1,supplier1@gmail.com,9876543210,-1,North,2025/01/08
+SUP002,supplier_2,supplier2@gmail.com,9876543210,3.8,North,2025/01/07
+SUP003,Supplier 3,supplier3@gmail.com,,HIGH,North,INVALID_DATE
+SUP004,supplier_4,supplier4@gmail.com,0000000000,3.8,NORTH,2025-01-04
+SUP005,supplier_5,supplier5@gmail.com,9876543210,HIGH,north,2025-01-19
+SUP006,Supplier 6,supplier6@gmail.com,9876543210,HIGH,north,2025-01-27
+SUP007,supplier_7,,9876543210,3.8,IN,2025/01/30
+SUP008,supplier_8,supplier8@gmail.com,,4.5,NORTH,INVALID_DATE
+SUP009,SUPPLIER-9,supplier9@gmail.com,98ABC43210,6.7,north,2025/01/02
+SUP010,supplier_10,supplier10@gmail.com,,-1,IN,2025/01/18
+SUP011,supplier_11,supplier11@gmail.com,,6.7,NORTH,2025/01/26
+SUP012,Supplier 12,supplier12@gmail.com,0000000000,6.7,NORTH,INVALID_DATE
+SUP013,SUPPLIER-13,supplier13@gmail.com,98ABC43210,4.5,North,2025/01/05
+SUP014,SUPPLIER-14,,,6.7,NORTH,INVALID_DATE
+SUP015,SUPPLIER-15,supplier15@gmail.com,98ABC43210,-1,NORTH,2025-01-15
+SUP016,supplier_16,supplier16@gmail.com,9876543210,6.7,North,INVALID_DATE
+SUP017,supplier_17,supplier17@gmail.com,,HIGH,NORTH,2025-01-09
+SUP018,supplier_18,supplier18@gmail.com,0000000000,HIGH,India,INVALID_DATE
+SUP019,Supplier 19,supplier19@gmail.com,9876543210,-1,IN,INVALID_DATE
+SUP020,SUPPLIER-20,supplier20@gmail.com,0000000000,6.7,North,2025/01/21
+SUP021,Supplier 21,,,-1,IN,2025/01/23
+SUP022,SUPPLIER-22,supplier22@gmail.com,9876543210,4.5,IN,2025-01-29
+SUP023,Supplier 23,supplier23@gmail.com,0000000000,4.5,IN,2025/01/17
+SUP024,supplier_24,supplier24@gmail.com,9876543210,4.5,IN,INVALID_DATE
+SUP025,supplier_25,supplier25@gmail.com,,6.7,North,2025-01-27
+SUP026,Supplier 26,supplier26@gmail.com,,3.8,India,INVALID_DATE
+SUP027,SUPPLIER-27,supplier27@gmail.com,,HIGH,north,INVALID_DATE
+SUP028,supplier_28,,98ABC43210,-1,NORTH,2025/01/15
+SUP029,supplier_29,supplier29@gmail.com,9876543210,HIGH,IN,INVALID_DATE
+SUP030,SUPPLIER-30,supplier30@gmail.com,9876543210,6.7,North,INVALID_DATE
+SUP031,supplier_31,supplier31@gmail.com,98ABC43210,HIGH,IN,INVALID_DATE
+SUP032,SUPPLIER-32,supplier32@gmail.com,,-1,NORTH,INVALID_DATE
+SUP033,supplier_33,supplier33@gmail.com,9876543210,6.7,north,2025-01-26
+SUP034,Supplier 34,supplier34@gmail.com,98ABC43210,4.5,IN,2025/01/13
+SUP035,SUPPLIER-35,,98ABC43210,3.8,India,2025-01-30
+SUP036,SUPPLIER-36,supplier36@gmail.com,98ABC43210,HIGH,IN,2025/01/05
+SUP037,Supplier 37,supplier37@gmail.com,98ABC43210,6.7,IN,INVALID_DATE
+SUP038,supplier_38,supplier38@gmail.com,98ABC43210,4.5,north,2025-01-28
+SUP039,Supplier 39,supplier39@gmail.com,98ABC43210,4.5,IN,2025/01/03
+SUP040,Supplier 40,supplier40@gmail.com,9876543210,6.7,North,2025/01/29
+SUP041,supplier_41,supplier41@gmail.com,,HIGH,NORTH,2025/01/06
+SUP042,Supplier 42,,98ABC43210,6.7,north,2025/01/12
+SUP043,SUPPLIER-43,supplier43@gmail.com,98ABC43210,HIGH,North,2025/01/29
+SUP044,supplier_44,supplier44@gmail.com,0000000000,6.7,North,2025-01-19
+SUP045,Supplier 45,supplier45@gmail.com,,6.7,north,INVALID_DATE
+SUP046,Supplier 46,supplier46@gmail.com,9876543210,3.8,NORTH,2025-01-29
+SUP047,supplier_47,supplier47@gmail.com,0000000000,3.8,India,2025-01-14
+SUP048,supplier_48,supplier48@gmail.com,,4.5,NORTH,2025-01-26
+SUP049,SUPPLIER-49,,9876543210,4.5,north,2025/01/23
+SUP050,supplier_50,supplier50@gmail.com,9876543210,HIGH,NORTH,2025-01-11
+SUP006,Supplier 6,supplier6@gmail.com,9876543210,HIGH,north,2025-01-27

@@ -1,0 +1,52 @@
+route_id,origin_city,origin_state,destination_city,destination_state,distance_km,expected_transit_days,route_type,is_active,last_updated
+R001,Indore,Madhya Pradesh,Ahmedabad,Gujarat,1500,2,Express,No,INVALID_DATE
+R002,mumbai,MAHARASHTRA,Delhi,DELHI,FAR,1,STANDARD,Yes,2025/01/10
+R003,kolkata,WEST BENGAL,Indore,MADHYA PRADESH,200,3,Express,No,INVALID_DATE
+R004,bengaluru,Karnataka,Pune,Maharashtra,-100,0,Express,Y,2025/01/31
+R005,bengaluru,Karnataka,Kolkata,WEST BENGAL,200,2,STANDARD,Y,2025-01-27
+R006,Indore,MADHYA PRADESH,Delhi,DELHI,-100,2,express,N,2025-01-25
+R007,Hyderabad,Telangana,Pune,MAHARASHTRA,200,1,Express,No,INVALID_DATE
+R008,Indore,MADHYA PRADESH,Jaipur,RAJASTHAN,FAR,2,express,N,2025-01-03
+R009,Delhi,DELHI,Mumbai,Maharashtra,200,1,express,No,INVALID_DATE
+R010,pune,Maharashtra,Kolkata,WEST BENGAL,200,2,express,N,2025-01-25
+R011,chennai,Tamil Nadu,Hyderabad,Telangana,1500,1,express,Y,INVALID_DATE
+R012,Mumbai,Maharashtra,Jaipur,Rajasthan,-100,TWO,Express,No,INVALID_DATE
+R013,delhi,Delhi,Mumbai,MAHARASHTRA,-100,1,Express,N,2025/01/14
+R014,Ahmedabad,GUJARAT,Hyderabad,Telangana,-100,0,STANDARD,N,INVALID_DATE
+R015,Chennai,Tamil Nadu,Kolkata,West Bengal,-100,TWO,Express,No,INVALID_DATE
+R016,Bengaluru,Karnataka,Kolkata,WEST BENGAL,1500,1,STANDARD,No,2025-01-24
+R017,chennai,Tamil Nadu,Pune,Maharashtra,FAR,0,Express,Yes,INVALID_DATE
+R018,hyderabad,TELANGANA,Pune,MAHARASHTRA,-100,3,express,N,2025/01/24
+R019,chennai,TAMIL NADU,Chennai,Tamil Nadu,1500,3,express,N,INVALID_DATE
+R020,kolkata,WEST BENGAL,Hyderabad,TELANGANA,FAR,2,Express,No,INVALID_DATE
+R021,Kolkata,West Bengal,Hyderabad,TELANGANA,-100,TWO,STANDARD,Y,2025-01-04
+R022,Mumbai,Maharashtra,Pune,MAHARASHTRA,FAR,3,express,Yes,2025-01-03
+R023,indore,Madhya Pradesh,Chennai,Tamil Nadu,200,2,STANDARD,N,2025-01-19
+R024,bengaluru,Karnataka,Hyderabad,Telangana,200,TWO,STANDARD,N,2025-01-01
+R025,hyderabad,TELANGANA,Delhi,DELHI,FAR,1,Express,Yes,2025/01/18
+R026,Hyderabad,TELANGANA,Indore,Madhya Pradesh,200,0,STANDARD,N,2025-01-01
+R027,mumbai,Maharashtra,Ahmedabad,GUJARAT,1500,2,Express,Y,INVALID_DATE
+R028,jaipur,RAJASTHAN,Pune,Maharashtra,200,0,Express,N,INVALID_DATE
+R029,Hyderabad,TELANGANA,Ahmedabad,GUJARAT,FAR,TWO,express,Yes,2025/01/31
+R030,pune,MAHARASHTRA,Pune,Maharashtra,-100,3,express,Y,2025-01-21
+R031,Hyderabad,Telangana,Delhi,DELHI,200,TWO,STANDARD,N,2025/01/25
+R032,Hyderabad,Telangana,Kolkata,WEST BENGAL,1500,0,Express,No,2025-01-16
+R033,hyderabad,Telangana,Delhi,DELHI,1500,2,express,N,2025/01/22
+R034,kolkata,WEST BENGAL,Pune,MAHARASHTRA,FAR,TWO,express,N,2025/01/21
+R035,bengaluru,Karnataka,Ahmedabad,GUJARAT,-100,0,express,Yes,2025/01/16
+R036,Hyderabad,TELANGANA,Delhi,Delhi,1500,-1,STANDARD,Yes,2025-01-31
+R037,Chennai,TAMIL NADU,Jaipur,Rajasthan,FAR,0,Express,Yes,INVALID_DATE
+R038,Hyderabad,Telangana,Kolkata,West Bengal,1500,TWO,express,No,2025/01/23
+R039,Ahmedabad,Gujarat,Indore,Madhya Pradesh,200,2,STANDARD,No,2025/01/27
+R040,Mumbai,Maharashtra,Hyderabad,Telangana,-100,3,express,N,2025/01/29
+R041,kolkata,WEST BENGAL,Mumbai,MAHARASHTRA,-100,3,STANDARD,No,INVALID_DATE
+R042,Jaipur,Rajasthan,Hyderabad,Telangana,-100,TWO,STANDARD,Y,INVALID_DATE
+R043,Pune,Maharashtra,Jaipur,Rajasthan,1500,0,Express,Y,INVALID_DATE
+R044,delhi,Delhi,Indore,MADHYA PRADESH,-100,-1,Express,No,INVALID_DATE
+R045,Pune,MAHARASHTRA,Kolkata,WEST BENGAL,200,3,STANDARD,N,INVALID_DATE
+R046,hyderabad,Telangana,Kolkata,WEST BENGAL,-100,1,express,N,2025-01-03
+R047,Bengaluru,KARNATAKA,Kolkata,West Bengal,1500,0,express,Yes,2025-01-26
+R048,Jaipur,RAJASTHAN,Delhi,Delhi,1500,1,express,No,2025/01/01
+R049,Mumbai,Maharashtra,Ahmedabad,Gujarat,200,1,STANDARD,N,INVALID_DATE
+R050,Hyderabad,TELANGANA,Pune,Maharashtra,1500,3,express,Y,INVALID_DATE
+R016,Bengaluru,Karnataka,Kolkata,WEST BENGAL,1500,1,STANDARD,No,2025-01-24
